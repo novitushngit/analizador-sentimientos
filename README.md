@@ -1,14 +1,14 @@
 # 🧠 Servicio Web de Análisis de Sentimientos (NLP)
 
-**Estudiante:** [Tu Nombre Completo]  
+**Estudiante:** Oscar Servando Lopez Sanchez / 202410060634  
 **Asignatura:** Computación en La Nube — Ing. Asalia Zavala  
 
 ## 📋 Descripción del Servicio
 Aplicación web desplegada en la nube capaz de clasificar automáticamente reseñas de clientes en tres categorías de sentimiento (**Positivo**, **Negativo** o **Neutral**) junto con su porcentaje de confianza. El modelo utiliza un pipeline de Procesamiento de Lenguaje Natural basado en vectorización **TF-IDF** (unigramas y bigramas) y **Regresión Logística**, entrenado sobre una muestra balanceada de reseñas reales.
 
 ## 🔗 Enlaces del Proyecto
-- **Aplicación en Producción (Streamlit):** [Pegar aquí tu URL de Streamlit al terminar la Fase 4]
-- **Notebook de Entrenamiento (Google Colab):** [Pegar aquí tu enlace compartido de Colab con permiso de lectura]
+- **Aplicación en Producción (Streamlit):** https://87j3w4hmrogfiwni2cndzx.streamlit.app/
+- **Notebook de Entrenamiento (Google Colab):** https://colab.research.google.com/drive/1iqA4_WghdWksd_NvMT44SJ6VDv2BDtiX?usp=sharing
 - **Dataset Original (Kaggle):** [Amazon Fine Food Reviews](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews)
 
 ## 📊 Evidencia de Entrenamiento y Evaluación (Google Colab)
